@@ -1,8 +1,6 @@
 # Hi, I'm AhmeD GmaeeY 👋
 
-🎬 Film & TV Director turned Software Developer
-💻 Building desktop apps, mobile apps & backend systems
-📍 Based in Alexandria, Egypt
+🎬 Cinema Director 🎥 TV Director 🎭 TV Actor 🎤 Singer ✨ Over 17 Years of Experience in Film & Television 💻 Software Developer (Beginning My Journey) 🔐 Currently Learning Cybersecurity
 
 ---
 
@@ -12,7 +10,7 @@
 - 📱 **Mobile Apps** — cross-platform utilities & AI integration
 - ☁️ **Backend Systems** — Cloudflare Workers + D1 databases
 - 🔒 **Focus Areas** — structured outputs, tool-calling workflows, security
-- 🧠 **AI Integration** — LLM APIs & local inference (Phi-3/Phi-4 via ONNX)
+- 🧠 **AI Integration** — LLM APIs & local inference
 
 ---
 
