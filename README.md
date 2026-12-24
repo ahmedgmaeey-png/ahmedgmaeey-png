@@ -1,5 +1,7 @@
 <div align="center">
-  <img src="IMAGE_URL" width="220" alt="Red Phoenix Logo" />
+  <img src="assets/branding/red-phoenix.png"
+       width="220"
+       alt="Red Phoenix Logo" />
 </div>
 
 # Hi, I'm AhmeD GmaeeY 👋
