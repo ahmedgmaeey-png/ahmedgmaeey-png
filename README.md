@@ -1,4 +1,9 @@
-# Hi, I'm AhmeD GmaeeY 👋
+
+<div align="center">
+  <img src="red-phoenix-logo.png" width="220" alt="Red Phoenix Logo" />
+</div>
+
+Hi, I'm AhmeD GmaeeY 👋
 
 🎬 Cinema Director 🎥 TV Director 🎭 TV Actor 🎤 Singer ✨ Over 17 Years of Experience in Film & Television 💻 Software Developer (Beginning My Journey) 🔐 Currently Learning Cybersecurity
 
