@@ -1,6 +1,7 @@
 <div align="center">
-  <img src="Red-phoenix-logo.png" width="220" alt="Ahmed GmaeeY - Red Phoenix" />
+  <img src="./Red-phoenix-logo.png" width="180" alt="Ahmed GmaeeY - Red Phoenix" />
 </div>
+
 
 
 Hi, I'm AhmeD GmaeeY 👋
