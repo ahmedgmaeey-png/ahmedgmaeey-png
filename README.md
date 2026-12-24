@@ -1,4 +1,6 @@
-<img width="1254" height="1254" alt="WhatsApp Image 2026-12-10 at 12 13 09 AM" src="https://github.com/user-attachments/assets/88a64800-07de-4b87-a25e-66f2fb490eb6" />
+<div align="center">
+  <img src="IMAGE_URL" width="220" alt="Red Phoenix Logo" />
+</div>
 
 # Hi, I'm AhmeD GmaeeY 👋
 
