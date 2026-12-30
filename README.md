@@ -3,14 +3,11 @@
 </div>
 
 
-
-Hi, I'm AhmeD GmaeeY 👋
-
-🎬 Cinema Director 🎥 TV Director 🎭 TV Actor 🎤 Singer ✨ Over 17 Years of Experience in Film & Television 💻 Software Developer (Beginning My Journey) 🔐 Currently Learning Cybersecurity
+Multidisciplinary Creative Professional | Film & TV Director | Cinematography | Video Editing | Production | Actor | Singer-Songwriter | Paltalk Experience | Egyptian Armed Forces Productions (2022) | Egyptian Syndicate of Cinematic Professions Member
 
 ---
 
-## What I'm Working On
+  What I'm Working On
 
 - 🖥️ **Desktop Apps** — AI-powered tools with pluggable interfaces
 - 📱 **Mobile Apps** — cross-platform utilities & AI integration
