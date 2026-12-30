@@ -3,7 +3,8 @@
 </div>
 
 
-Multidisciplinary Creative Professional | Film & TV Director | Cinematography | Video Editing | Production | Actor | Singer-Songwriter | Paltalk Experience | Egyptian Armed Forces Productions (2022) | Egyptian Syndicate of Cinematic Professions Member
+
+Film/TV Director & Editor | Paltalk 2015–18 | Egyptian Armed Forces Productions: Directing/Cinematography (2022) | Actor | Singer-Songwriter | Film Syndicate Member
 
 ---
 
