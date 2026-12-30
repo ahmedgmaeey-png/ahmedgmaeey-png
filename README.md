@@ -6,7 +6,6 @@
 
 Film/TV Director & Editor | Paltalk 2015–18 | Egyptian Armed Forces Productions: Directing/Cinematography (2022) | Actor | Singer-Songwriter | Film Syndicate Member
 
----
 
   What I'm Working On
 
@@ -15,14 +14,6 @@ Film/TV Director & Editor | Paltalk 2015–18 | Egyptian Armed Forces Production
 - ☁️ **Backend Systems** — Cloudflare Workers + D1 databases
 - 🔒 **Focus Areas** — structured outputs, tool-calling workflows, security
 - 🧠 **AI Integration** — LLM APIs & local inference
-
----
-
-## Tech Stack
-
-- **Languages:** C#, JavaScript, HTML/CSS
-- **Desktop:** .NET 8, WPF
-- **Mobile:** Cross-platform frameworks
 
 ## Background
 
@@ -37,4 +28,4 @@ Film/TV Director & Editor | Paltalk 2015–18 | Egyptian Armed Forces Production
 
 ---
 
-*Currently building. More to come.*
+Currently building. More to come.
